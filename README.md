@@ -22,4 +22,4 @@ Sitio web de una sola página (*Onepage*) dedicado a **Dragon Ball**, desarrolla
 
 ## Enlace al Deploy
 
-- **GitHub Pages:** `https://tu-usuario.github.io/nombre-del-repositorio/` *(reemplazar por el enlace generado al activar GitHub Pages desde Settings > Pages)*.
+- **GitHub Pages:** `https://aagianesin.github.io/Andres_Gianesin_Javascript_TP_Integrador/`
