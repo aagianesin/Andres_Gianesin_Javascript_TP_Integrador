@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Universo Dragon Ball - Onepage</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="inicio">
+
+  <header class="header">
+    <div class="header-contenido">
+      <h1 class="logo">Universo Dragon Ball</h1>
+      <button id="menuBtn" class="menu-btn" aria-label="Abrir menú">☰</button>
+      <nav id="navMenu" class="nav">
+        <a href="#inicio">Inicio</a>
+        <a href="#historia">Historia</a>
+        <a href="#personajes">Personajes API</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="historia" class="seccion contenido-principal">
+      <div class="contenedor">
+        <h2>El mundo de Dragon Ball</h2>
+        <p>
+          Creada por Akira Toriyama, Dragon Ball sigue las aventuras de Son Goku desde su infancia
+          en busca de las Esferas del Dragón hasta las batallas más intensas para proteger la Tierra
+          y el universo junto a sus aliados.
+        </p>
+        <div class="sagas-grid">
+          <article class="saga-card">
+            <h3>Dragon Ball</h3>
+            <p>La búsqueda original de las siete Esferas del Dragón, el entrenamiento con el Maestro Roshi y los Torneos de las Artes Marciales.</p>
+          </article>
+          <article class="saga-card">
+            <h3>Dragon Ball Z</h3>
+            <p>La llegada de los Saiyajin, Freezer, Cell y Majin Buu, junto con el despertar del legendario Super Saiyajin.</p>
+          </article>
+          <article class="saga-card">
+            <h3>Dragon Ball Super</h3>
+            <p>El encuentro con los Dioses de la Destrucción, nuevas transformaciones divinas y el Torneo del Poder entre universos.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="personajes" class="seccion seccion-api">
+      <div class="contenedor">
+        <h2>Buscador de Personajes</h2>
+        <p class="subtitulo">Explorá los guerreros obtenidos desde la Dragon Ball API.</p>
+
+        <div class="buscador">
+          <input type="text" id="nombrePersonaje" placeholder="Escribí el nombre de un personaje (ej: Goku, Vegeta)...">
+          <button id="buscarBtn" type="button">Buscar</button>
+          <button id="todosBtn" type="button" class="btn-secundario">Ver todos</button>
+        </div>
+
+        <div id="estadoApi" class="estado-api"></div>
+        <div id="resultado" class="grid-personajes"></div>
+      </div>
+    </section>
+
+    <section id="contacto" class="seccion seccion-formulario">
+      <div class="contenedor">
+        <h2>Comunidad Z - Contacto</h2>
+        <p class="subtitulo">Dejanos tu mensaje o sugerencia de personaje para sumar a la página.</p>
+
+        <form id="formularioContacto" class="formulario" novalidate>
+          <div class="campo">
+            <label for="nombreUsuario">Nombre *</label>
+            <input type="text" id="nombreUsuario" name="nombreUsuario" placeholder="Tu nombre">
+          </div>
+
+          <div class="campo">
+            <label for="correoUsuario">Correo electrónico *</label>
+            <input type="email" id="correoUsuario" name="correoUsuario" placeholder="ejemplo@correo.com">
+          </div>
+
+          <div class="campo">
+            <label for="personajeFavorito">Personaje favorito *</label>
+            <input type="text" id="personajeFavorito" name="personajeFavorito" placeholder="Ej: Gohan, Piccolo, Trunks...">
+          </div>
+
+          <div class="campo">
+            <label for="mensajeUsuario">Mensaje *</label>
+            <textarea id="mensajeUsuario" name="mensajeUsuario" rows="4" placeholder="Escribí tu mensaje..."></textarea>
+          </div>
+
+          <button type="submit">Enviar mensaje</button>
+          <p id="mensajeFormulario" class="mensaje-formulario"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="contenedor footer-contenido">
+      <div>
+        <p><strong>Autor:</strong> Estudiante Tecno3F</p>
+        <p><strong>Contacto:</strong> contacto@universodragonball.com</p>
+        <p>&copy; <span id="anioActual"></span> Universo Dragon Ball. Todos los derechos reservados.</p>
+      </div>
+
+      <div class="footer-enlaces">
+        <a href="#inicio">Inicio</a>
+        <a href="#historia">Historia</a>
+        <a href="#personajes">Personajes API</a>
+        <a href="#contacto">Contacto</a>
+      </div>
+
+      <button id="volverArribaBtn" type="button" class="btn-arriba">Volver arriba ↑</button>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
